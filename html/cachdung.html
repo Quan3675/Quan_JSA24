@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cách Sử Dụng - Todo AI</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:Arial,sans-serif;
+      background:#f5f7fb;
+      color:#111827;
+    }
+
+    header{
+      width:100%;
+      background:#111827;
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    .logo{
+      color:white;
+      font-size:28px;
+      font-weight:bold;
+    }
+
+    nav{
+      display:flex;
+      gap:25px;
+      flex-wrap:wrap;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:white;
+      font-size:15px;
+      transition:0.2s;
+      padding:10px 14px;
+      border-radius:10px;
+    }
+
+    nav a:hover{
+      background:#4f46e5;
+    }
+
+    .hero{
+      min-height:100vh;
+      background:linear-gradient(
+        135deg,
+        #4f46e5,
+        #7c3aed,
+        #9333ea
+      );
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:50px 8%;
+    }
+
+    .container{
+      width:100%;
+      max-width:1200px;
+      background:white;
+      border-radius:25px;
+      overflow:hidden;
+      display:grid;
+      grid-template-columns:1fr 1.2fr;
+      box-shadow:0 20px 50px rgba(0,0,0,0.25);
+    }
+
+    .left{
+      background:linear-gradient(
+        180deg,
+        #111827,
+        #1f2937
+      );
+      color:white;
+      padding:50px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+    }
+
+    .tag{
+      background:#4f46e5;
+      width:max-content;
+      padding:10px 18px;
+      border-radius:999px;
+      font-size:14px;
+      font-weight:bold;
+      margin-bottom:20px;
+    }
+
+    .left h1{
+      font-size:45px;
+      margin-bottom:20px;
+    }
+
+    .left p{
+      color:#d1d5db;
+      line-height:1.7;
+      font-size:17px;
+    }
+
+    .right{
+      padding:40px;
+      background:#f9fafb;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      padding:25px;
+      margin-bottom:20px;
+      border:1px solid #eee;
+      box-shadow:0 10px 25px rgba(0,0,0,0.06);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card h2{
+      margin-bottom:15px;
+      color:#4f46e5;
+    }
+
+    .card p{
+      color:#6b7280;
+      line-height:1.7;
+    }
+
+    footer{
+      background:#111827;
+      color:white;
+      text-align:center;
+      padding:45px 8%;
+    }
+
+    footer h2{
+      margin-bottom:10px;
+    }
+
+    footer p{
+      color:#d1d5db;
+      line-height:1.7;
+    }
+
+    @media(max-width:900px){
+
+      .container{
+        grid-template-columns:1fr;
+      }
+
+      .left{
+        text-align:center;
+      }
+
+      .tag{
+        margin:auto auto 20px;
+      }
+    }
+
+    @media(max-width:600px){
+
+      header{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      nav{
+        justify-content:center;
+      }
+
+      .left{
+        padding:35px 25px;
+      }
+
+      .left h1{
+        font-size:32px;
+      }
+
+      .right{
+        padding:20px;
+      }
+
+      .card{
+        padding:20px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+
+    <div class="logo">
+      Todo AI
+    </div>
+
+    <nav>
+
+      <a href="login.html">
+        Login
+      </a>
+
+      <a href="register.html">
+        Register
+      </a>
+
+      <a href="home.html">
+        Home
+      </a>
+
+      <a href="feedback.html">
+        Feedback
+      </a>
+
+      <a href="gioithieu.html">
+        Giới thiệu
+      </a>
+
+      <a href="cachdung.html">
+        How to use
+      </a>
+
+    </nav>
+
+  </header>
+
+  <section class="hero">
+
+    <div class="container">
+
+      <div class="left">
+
+        <div class="tag">
+          Todo AI
+        </div>
+
+        <h1>
+          Cách Sử Dụng Todo AI
+        </h1>
+
+        <p>
+          Hướng dẫn sử dụng website quản lý công việc
+          nhanh chóng và dễ dàng cho mọi người dùng.
+        </p>
+
+      </div>
+
+      <div class="right">
+
+        <div class="card">
+
+          <h2>
+            Bước 1
+          </h2>
+
+          <p>
+            Đăng ký tài khoản mới tại trang Register
+            để bắt đầu sử dụng Todo AI.
+          </p>
+
+        </div>
+
+        <div class="card">
+
+          <h2>
+            Bước 2
+          </h2>
+
+          <p>
+            Đăng nhập bằng username và password
+            đã tạo trước đó.
+          </p>
+
+        </div>
+
+        <div class="card">
+
+          <h2>
+            Bước 3
+          </h2>
+
+          <p>
+            Nhập công việc vào ô Todo và nhấn
+            nút "Thêm" để tạo công việc mới.
+          </p>
+
+        </div>
+
+        <div class="card">
+
+          <h2>
+            Bước 4
+          </h2>
+
+          <p>
+            Sử dụng nút "Sửa" để chỉnh sửa
+            công việc và nút "Xóa" để xóa Todo.
+          </p>
+
+        </div>
+
+        <div class="card">
+
+          <h2>
+            Bước 5
+          </h2>
+
+          <p>
+            Gửi Feedback để đóng góp ý kiến
+            giúp Todo AI phát triển tốt hơn.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+
+    
+
+  </footer>
+
+</body>
+</html>

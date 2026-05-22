@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home - Todo AI</title>
+  <link
+    rel="stylesheet"
+    href="home.css"
+  />
+
+
+</head>
+
+<body>
+
+  <header>
+
+    <div class="logo">
+      Todo AI
+    </div>
+
+    <nav>
+      <a href="login.html">
+        Login
+      </a>
+
+      <a href="register.html">
+        Register
+      </a>
+
+      <a href="home.html">
+        Home
+      </a>
+
+      <a href="feedback.html">
+        Feedback
+      </a>
+      <a href="gioithieu.html">
+        Intro
+      </a>
+      <a href="cachdung.html">
+        How to use
+      </a>
+    </nav>
+
+  </header>
+
+  <section class="hero">
+
+    <div class="container">
+
+      <div class="left">
+
+        <div class="tag">
+          Todo AI
+        </div>
+
+        <h1>
+          Dashboard Công Việc
+        </h1>
+
+        <p>
+          Theo dõi và quản lý công việc mỗi ngày
+          nhanh chóng và hiệu quả.
+        </p>
+
+      </div>
+
+      <div class="right">
+
+        <div class="top-bar">
+
+          <h2>
+            Todo List
+          </h2>
+
+          <button
+            class="logout"
+            onclick="logout()"
+          >
+            Đăng xuất
+          </button>
+
+        </div>
+
+        <div class="todo-input-box">
+
+          <input
+            id="todo-input"
+            placeholder="Nhập công việc..."
+          >
+
+          <button onclick="addTodo()">
+            Thêm
+          </button>
+
+        </div>
+
+        <div id="todo-list"></div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="features">
+
+
+  </section>
+
+  <footer>
+    <h2>
+      Todo AI
+    </h2>
+
+    <p>
+      Website quản lý công việc 
+    </p>
+  </footer>
+  <script src="home.js"></script>
+
+</body>
+</html>
